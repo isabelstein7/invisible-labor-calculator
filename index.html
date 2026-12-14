@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invisible Labor Calculator</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+  <header class="top">
+    <h1 id="headline"></h1>
+    <p id="tagline"></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Where do you live?</h2>
+      <select id="state" aria-label="State"></select>
+    </section>
+
+    <section class="card">
+      <h2>2. Hours per week you spend on…</h2>
+      <div id="tasks"></div>
+    </section>
+
+    <section class="card result">
+      <h2>3. What this work is worth</h2>
+      <div class="totals">
+        <div><span id="t-week">$0</span><small>per week</small></div>
+        <div><span id="t-month">$0</span><small>per month</small></div>
+        <div class="big"><span id="t-year">$0</span><small>per year</small></div>
+      </div>
+      <ul id="breakdown"></ul>
+      <div class="actions">
+        <button id="btn-invoice" class="primary">Download as invoice (PDF)</button>
+        <button id="btn-job" class="primary">Download as job description &amp; salary (PDF)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Estimates only. Hourly rates are state median wages for comparable paid jobs, from the U.S. Bureau of Labor Statistics (OEWS, May 2024). They are conservative: they reflect a worker's wage, not an agency's price. Nothing you enter leaves your device.</p>
+  </footer>
+
+  <div id="doc-root" class="doc-root"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/export.js"></script>
+</body>
+</html>

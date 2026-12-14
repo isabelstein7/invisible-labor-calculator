@@ -1,0 +1,7 @@
+html[data-theme="sage"] {
+  --bg: #f3f1e8; --text: #2f3a2f; --card: #fbfaf4; --card-border: 1px solid #d5d8c3; --shadow: 0 2px 8px rgba(70,90,60,.1);
+  --hero-bg: linear-gradient(135deg, #6f8f6a, #a9b98a); --hero-text: #fff;
+  --accent: #4d6b4a; --accent-text: #fff; --tile: #e7ebd9; --radius: 16px;
+  --head-font: "Palatino Linotype", Palatino, Georgia, serif; --body-font: "Avenir Next", "Segoe UI", sans-serif;
+  --head-transform: none; --btn-transform: none;
+}
